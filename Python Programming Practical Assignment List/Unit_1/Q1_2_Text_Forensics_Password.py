@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 1  Question: 1.2
 text = input("Enter a paragraph: ")
 password = input("Enter candidate password: ")
 
