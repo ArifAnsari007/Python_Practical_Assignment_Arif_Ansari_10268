@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 4  Question: 4.2
 import csv, json
 import xml.etree.ElementTree as ET
 from html import escape
