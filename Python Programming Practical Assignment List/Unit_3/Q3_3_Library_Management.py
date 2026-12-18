@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 3  Question: 3.3
 from datetime import date, timedelta
 
 class Book:
