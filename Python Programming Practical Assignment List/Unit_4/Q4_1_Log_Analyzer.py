@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 4  Question: 4.1
 from collections import Counter
 from datetime import datetime
 
