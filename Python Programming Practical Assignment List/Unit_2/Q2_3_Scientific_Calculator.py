@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 2  Question: 2.3
 import math
 
 class NegativeSqrtError(Exception):
