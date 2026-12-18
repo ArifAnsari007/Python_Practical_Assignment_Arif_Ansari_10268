@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 5  Question: 5.2
 import pandas as pd
 import matplotlib.pyplot as plt
 
