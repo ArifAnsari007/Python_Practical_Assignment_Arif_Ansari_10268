@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 5  Question: 5.1
 import pandas as pd
 import numpy as np
 
