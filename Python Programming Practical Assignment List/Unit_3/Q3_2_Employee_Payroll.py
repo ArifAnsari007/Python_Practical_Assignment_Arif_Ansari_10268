@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 3  Question: 3.2
 class Employee:
     def __init__(self, emp_id, name, department, base_salary):
         self.emp_id = emp_id
