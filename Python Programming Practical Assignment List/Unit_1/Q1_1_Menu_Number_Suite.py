@@ -1,4 +1,4 @@
-# Name: __________  Roll No: __________  Unit: 1  Question: 1.1
+
 while True:
     print("\n1.Prime  2.Armstrong/Palindrome  3.GCD/LCM  4.Pattern  5.Future option  0.Exit")
     choice = input("Enter choice: ").strip()
