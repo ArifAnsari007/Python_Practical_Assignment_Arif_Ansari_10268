@@ -1,4 +1,3 @@
-# Name: __________  Roll No: __________  Unit: 2  Question: 2.2
 operations = 0
 
 def factorial(n):
